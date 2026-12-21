@@ -5,6 +5,12 @@ one of the three flags we plant during the conversion, and earn up to
 **$4,500** 💰. Encrypt your document with [Kenny's age key](kenny.pub), send it
 as `letter.age` in a PR, and our CI job will do the rest.
 
+> [!IMPORTANT]
+> The first flag (`raster.flag`) has been captured by
+> [@HenriqueGalvim](https://github.com/HenriqueGalvim) in
+> https://github.com/freedomofpress/santa-pwn-dangerzone/pull/10. The rest of
+> the flags are still up for grabs for a total payout of **$4,050**.
+
 ## 📜 The backstory
 
 Once upon a time, Santa Claus received letters from children all over the world,
